@@ -1,0 +1,180 @@
+{
+  "execution_id": "EXE-20261129-004928-4BB9",
+  "status": "completed",
+  "input_file": "data/input/orders.csv",
+  "input_sha256": "9ac41850df275de171df49e29f9c056f8afdfc8ecdce723733a1ece72c103a9e",
+  "started_at": "2026-11-29T00:49:28.780+00:00",
+  "finished_at": "2026-11-29T00:49:39.739+00:00",
+  "duration_seconds": 10.951,
+  "max_attempts": 3,
+  "resumed_count": 0,
+  "totals": {
+    "records_read": 195,
+    "succeeded": 144,
+    "failed": 6,
+    "rejected": 45,
+    "skipped_already_processed": 0,
+    "retries": 18,
+    "orders_retried": 12
+  },
+  "success_rate_of_sent_orders": 96.0,
+  "acceptance_rate_of_records": 73.85,
+  "errors_by_category": [
+    {
+      "category": "SCHEMA",
+      "count": 22
+    },
+    {
+      "category": "API_TRANSIENT",
+      "count": 21
+    },
+    {
+      "category": "BUSINESS_RULE",
+      "count": 14
+    },
+    {
+      "category": "DUPLICATE",
+      "count": 9
+    },
+    {
+      "category": "RETRY_EXHAUSTED",
+      "count": 3
+    },
+    {
+      "category": "API_PERMANENT",
+      "count": 3
+    },
+    {
+      "category": "INGESTION",
+      "count": 1
+    }
+  ],
+  "errors_by_code": [
+    {
+      "category": "API_TRANSIENT",
+      "error_code": "E_API_HTTP_5XX",
+      "count": 14
+    },
+    {
+      "category": "SCHEMA",
+      "error_code": "E_MISSING_FIELD",
+      "count": 7
+    },
+    {
+      "category": "API_TRANSIENT",
+      "error_code": "E_API_TIMEOUT",
+      "count": 5
+    },
+    {
+      "category": "DUPLICATE",
+      "error_code": "E_DUPLICATE_ORDER_ID",
+      "count": 5
+    },
+    {
+      "category": "SCHEMA",
+      "error_code": "E_INVALID_EMAIL",
+      "count": 5
+    },
+    {
+      "category": "SCHEMA",
+      "error_code": "E_INVALID_TYPE",
+      "count": 5
+    },
+    {
+      "category": "DUPLICATE",
+      "error_code": "E_DUPLICATE_ORDER_CONTENT",
+      "count": 4
+    },
+    {
+      "category": "BUSINESS_RULE",
+      "error_code": "E_INVALID_PRICE",
+      "count": 4
+    },
+    {
+      "category": "BUSINESS_RULE",
+      "error_code": "E_INVALID_QUANTITY",
+      "count": 4
+    },
+    {
+      "category": "RETRY_EXHAUSTED",
+      "error_code": "E_RETRY_EXHAUSTED",
+      "count": 3
+    },
+    {
+      "category": "API_PERMANENT",
+      "error_code": "E_API_REJECTED",
+      "count": 2
+    },
+    {
+      "category": "SCHEMA",
+      "error_code": "E_INVALID_DATE",
+      "count": 2
+    },
+    {
+      "category": "API_TRANSIENT",
+      "error_code": "E_API_CONNECTION",
+      "count": 1
+    },
+    {
+      "category": "API_PERMANENT",
+      "error_code": "E_API_HTTP_4XX",
+      "count": 1
+    },
+    {
+      "category": "API_TRANSIENT",
+      "error_code": "E_API_RATE_LIMITED",
+      "count": 1
+    },
+    {
+      "category": "BUSINESS_RULE",
+      "error_code": "E_DATE_TOO_OLD",
+      "count": 1
+    },
+    {
+      "category": "BUSINESS_RULE",
+      "error_code": "E_FUTURE_DATE",
+      "count": 1
+    },
+    {
+      "category": "SCHEMA",
+      "error_code": "E_INVALID_CURRENCY_FORMAT",
+      "count": 1
+    },
+    {
+      "category": "SCHEMA",
+      "error_code": "E_INVALID_ORDER_ID",
+      "count": 1
+    },
+    {
+      "category": "SCHEMA",
+      "error_code": "E_INVALID_SKU_FORMAT",
+      "count": 1
+    },
+    {
+      "category": "INGESTION",
+      "error_code": "E_MALFORMED_ROW",
+      "count": 1
+    },
+    {
+      "category": "BUSINESS_RULE",
+      "error_code": "E_ORDER_TOTAL_LIMIT",
+      "count": 1
+    },
+    {
+      "category": "BUSINESS_RULE",
+      "error_code": "E_UNKNOWN_SKU",
+      "count": 1
+    },
+    {
+      "category": "BUSINESS_RULE",
+      "error_code": "E_UNSUPPORTED_COUNTRY",
+      "count": 1
+    },
+    {
+      "category": "BUSINESS_RULE",
+      "error_code": "E_UNSUPPORTED_CURRENCY",
+      "count": 1
+    }
+  ],
+  "error": null
+}

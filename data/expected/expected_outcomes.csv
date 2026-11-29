@@ -1,0 +1,196 @@
+row_number,order_id,expected_status,expected_codes,expected_attempts,scenario
+1,ORD-000001,succeeded,,1,valid order
+2,ORD-000002,succeeded,,1,valid order
+3,ORD-000003,succeeded,,1,valid order
+4,ORD-000004,succeeded,,1,valid order
+5,ORD-000005,succeeded,,1,valid order
+6,ORD-000006,succeeded,,1,valid order
+7,ORD-000007,succeeded,,1,valid order
+8,ORD-000008,succeeded,,1,valid order
+9,ORD-000009,succeeded,,1,valid order
+10,ORD-000010,succeeded,,1,valid order
+11,ORD-000011,succeeded,,1,valid order
+12,ORD-000012,succeeded,,1,valid order
+13,ORD-000013,succeeded,,1,valid order
+14,ORD-000014,succeeded,,1,valid order
+15,ORD-000015,succeeded,,1,valid order
+16,ORD-000016,succeeded,,1,valid order
+17,ORD-000017,succeeded,,1,valid order
+18,ORD-000018,succeeded,,1,valid order
+19,ORD-000019,succeeded,,1,valid order
+20,ORD-000020,succeeded,,1,valid order
+21,ORD-000021,succeeded,,1,valid order
+22,ORD-000022,succeeded,,3,"two HTTP 503s, then accepted"
+23,ORD-000023,succeeded,,1,valid order
+24,ORD-000024,succeeded,,1,valid order
+25,ORD-000025,succeeded,,1,valid order
+26,ORD-000026,succeeded,,1,valid order
+27,ORD-000228,rejected,E_INVALID_DATE,0,30 February does not exist
+28,ORD-000027,succeeded,,1,valid order
+29,ORD-000028,succeeded,,1,valid order
+30,ORD-000218,rejected,E_INVALID_PRICE,0,unit_price -15.00 invalid
+31,ORD-000029,succeeded,,2,"one HTTP 500, then accepted"
+32,ORD-000209,rejected,E_MISSING_FIELD,0,unit_price left empty
+33,ORD-000030,succeeded,,2,"one HTTP 500, then accepted"
+34,ORD-000031,succeeded,,1,valid order
+35,ORD-000032,succeeded,,1,valid order
+36,ORD-000033,succeeded,,1,valid order
+37,ORD-000217,rejected,E_INVALID_PRICE,0,unit_price 0.00 invalid
+38,ORD-000034,succeeded,,1,valid order
+39,ORD-000035,succeeded,,1,valid order
+40,ORD-000036,succeeded,,1,valid order
+41,ORD-000037,succeeded,,1,valid order
+42,ORD-000038,succeeded,,1,valid order
+43,ORD-000039,succeeded,,1,valid order
+44,ORD-000040,succeeded,,1,valid order
+45,ORD-000041,succeeded,,1,valid order
+46,ORD-000042,succeeded,,1,valid order
+47,ORD-000225,rejected,E_INVALID_EMAIL,0,email 'a..b@example.com' malformed
+48,ORD-000214,rejected,E_INVALID_QUANTITY,0,quantity 250 outside 1-100
+49,ORD-000043,succeeded,,1,valid order
+50,ORD-000210,rejected,E_MISSING_FIELD,0,order_date left empty
+51,ORD-000044,succeeded,,1,valid order
+52,ORD-000045,succeeded,,1,valid order
+53,ORD-000046,succeeded,,1,valid order
+54,ORD-000047,succeeded,,1,valid order
+55,ORD-000007,rejected,E_DUPLICATE_ORDER_ID,0,exact copy of ORD-000007
+56,ORD-000048,succeeded,,1,valid order
+57,ORD-000049,succeeded,,1,valid order
+58,ORD-000050,succeeded,,1,valid order
+59,ORD-000051,succeeded,,1,valid order
+60,ORD-000052,succeeded,,1,valid order
+61,ORD-000234,rejected,E_UNKNOWN_SKU,0,SKU not in catalogue
+62,ORD-000236,rejected,E_ORDER_TOTAL_LIMIT,0,order total 29980.00 above 25000.00
+63,ORD-000053,succeeded,,1,valid order
+64,ORD-000054,succeeded,,1,valid order
+65,ORD-000055,succeeded,,1,valid order
+66,ORD-000215,rejected,E_INVALID_TYPE,0,quantity '2.5' is not a whole number
+67,ORD-000056,succeeded,,1,valid order
+68,ORD-000057,succeeded,,1,valid order
+69,ORD-000058,succeeded,,1,valid order
+70,ORD-000059,succeeded,,1,valid order
+71,ORD-000060,succeeded,,1,valid order
+72,ORD-000061,succeeded,,1,valid order
+73,ORD-000062,succeeded,,1,valid order
+74,ORD-000063,succeeded,,2,timeout after the API stored the order; retry returns the same confirmation
+75,ORD-000064,succeeded,,1,valid order
+76,ORD-000065,succeeded,,1,valid order
+77,ORD-000066,succeeded,,3,"two HTTP 503s, then accepted"
+78,ORD-000067,succeeded,,1,valid order
+79,ORD-000068,succeeded,,1,valid order
+80,ORD-000069,succeeded,,1,valid order
+81,ORD-000239,rejected,E_INVALID_TYPE;E_INVALID_TYPE,0,two type errors on one row: quantity and unit_price
+82,ORD-000070,succeeded,,1,valid order
+83,ORD-000071,succeeded,,1,valid order
+84,ORD-000072,succeeded,,1,valid order
+85,ORD-000073,succeeded,,1,valid order
+86,ORD-000213,rejected,E_INVALID_QUANTITY,0,quantity 101 outside 1-100
+87,ORD-000074,succeeded,,1,valid order
+88,ORD-000075,succeeded,,1,valid order
+89,ORD-000208,rejected,E_MISSING_FIELD,0,customer_name left empty
+90,ORD-000202,rejected,E_DUPLICATE_ORDER_CONTENT,0,same order as ORD-000072 under a new order_id
+91,ORD-000238,rejected,E_MISSING_FIELD,0,empty email and quantity 0 (schema error stops rule checks)
+92,ORD-000076,succeeded,,1,valid order
+93,ORD-000229,rejected,E_INVALID_DATE,0,date not in YYYY-MM-DD format
+94,ORD-000230,rejected,E_DATE_TOO_OLD,0,order date before 2024-01-01
+95,ORD-000077,succeeded,,3,"two HTTP 503s, then accepted"
+96,ORD-000240,rejected,E_MALFORMED_ROW,0,row has one value more than the header
+97,ORD-000078,succeeded,,1,valid order
+98,ORD-000079,succeeded,,1,valid order
+99,ORD-000080,succeeded,,1,valid order
+100,ORD-000233,rejected,E_UNSUPPORTED_COUNTRY,0,country not served
+101,ORD-000216,rejected,E_INVALID_TYPE,0,quantity 'three' is not a whole number
+102,ORD-000081,succeeded,,1,valid order
+103,ORD-000082,succeeded,,1,valid order
+104,ORD-000083,succeeded,,1,valid order
+105,ORD-000222,rejected,E_INVALID_EMAIL,0,email 'anna.kamau@' malformed
+106,ORD-000084,succeeded,,1,valid order
+107,ORD-000085,succeeded,,1,valid order
+108,ORD-000086,succeeded,,1,valid order
+109,ORD-000087,succeeded,,1,valid order
+110,ORD-000058,rejected,E_DUPLICATE_ORDER_ID,0,exact copy of ORD-000058
+111,ORD-000088,succeeded,,2,"connection dropped once, then accepted"
+112,ORD-000089,succeeded,,1,valid order
+113,ORD-000090,succeeded,,1,valid order
+114,ORD-000091,succeeded,,1,valid order
+115,ORD-000092,succeeded,,1,valid order
+116,ORD-000093,succeeded,,1,valid order
+117,ORD-000094,succeeded,,1,valid order
+118,ORD-000095,succeeded,,1,valid order
+119,ORD-000096,succeeded,,1,valid order
+120,ORD-000097,succeeded,,1,valid order
+121,ORD-000226,rejected,E_INVALID_EMAIL,0,email 'space in@example.com' malformed
+122,ORD-000098,succeeded,,1,valid order
+123,ORD-000221,rejected,E_INVALID_TYPE,0,unit_price uses a decimal comma
+124,ORD-000099,succeeded,,1,valid order
+125,ORD-000100,succeeded,,1,valid order
+126,ORD-000101,succeeded,,1,valid order
+127,ORD-000223,rejected,E_INVALID_EMAIL,0,email 'no-at-sign.example.com' malformed
+128,ORD-000102,succeeded,,1,valid order
+129,ORD-000103,failed,E_RETRY_EXHAUSTED,3,"times out on every attempt (outcome unknown, needs reconciliation)"
+130,ORD-000104,succeeded,,1,valid order
+131,ORD-000105,succeeded,,1,valid order
+132,ORD-000212,rejected,E_INVALID_QUANTITY,0,quantity -3 outside 1-100
+133,ORD-000205,rejected,E_MISSING_FIELD,0,customer_email left empty
+134,ORD-000106,succeeded,,1,valid order
+135,ORD-000107,succeeded,,1,valid order
+136,ORD-000108,succeeded,,1,valid order
+137,ORD-000109,succeeded,,1,valid order
+138,ORD-000110,succeeded,,1,valid order
+139,ORD-000111,succeeded,,1,valid order
+140,ORD-000211,rejected,E_INVALID_QUANTITY,0,quantity 0 outside 1-100
+141,ORD-000112,succeeded,,1,valid order
+142,ORD-000113,failed,E_RETRY_EXHAUSTED,3,HTTP 503 on every attempt
+143,ORD-000227,rejected,E_FUTURE_DATE,0,order date in the future
+144,ORD-000114,succeeded,,1,valid order
+145,ORD-000219,rejected,E_INVALID_PRICE,0,unit_price 5000.01 invalid
+146,ORD-000115,succeeded,,1,valid order
+147,ORD-000116,succeeded,,1,valid order
+148,ORD-000117,succeeded,,1,valid order
+149,ORD-000118,failed,E_API_REJECTED,1,"HTTP 422 product discontinued: permanent, not retried"
+150,ORD-000119,succeeded,,1,valid order
+151,ORD-000120,failed,E_API_REJECTED,1,"HTTP 422 product discontinued: permanent, not retried"
+152,ORD-000033,rejected,E_DUPLICATE_ORDER_ID,0,exact copy of ORD-000033
+153,ORD-000121,succeeded,,2,timeout after the API stored the order; retry returns the same confirmation
+154,ORD-000224,rejected,E_INVALID_EMAIL,0,email 'x@example' malformed
+155,ORD-000122,succeeded,,1,valid order
+156,ORD-000123,succeeded,,1,valid order
+157,ORD-000201,rejected,E_DUPLICATE_ORDER_CONTENT,0,same order as ORD-000015 under a new order_id
+158,ORD-000220,rejected,E_INVALID_PRICE,0,unit_price 19.999 invalid
+159,ORD-000124,failed,E_API_HTTP_4XX,1,"HTTP 400: permanent, not retried"
+160,ORD-000125,failed,E_RETRY_EXHAUSTED,3,HTTP 503 on every attempt
+161,ORD-000126,succeeded,,1,valid order
+162,ORD-000127,succeeded,,1,valid order
+163,ORD-000128,succeeded,,1,valid order
+164,ORD-000129,succeeded,,1,valid order
+165,ORD-000130,succeeded,,1,valid order
+166,ORD-000131,succeeded,,1,valid order
+167,ORD-000132,succeeded,,1,valid order
+168,ORD-12,rejected,E_INVALID_ORDER_ID,0,order_id not in ORD-000000 format
+169,ORD-000231,rejected,E_UNSUPPORTED_CURRENCY,0,currency not accepted
+170,ORD-000207,rejected,E_MISSING_FIELD,0,quantity left empty
+171,ORD-000203,rejected,E_DUPLICATE_ORDER_CONTENT,0,same order as ORD-000096 under a new order_id
+172,ORD-000101,rejected,E_DUPLICATE_ORDER_ID,0,exact copy of ORD-000101
+173,ORD-000133,succeeded,,1,valid order
+174,ORD-000134,succeeded,,1,valid order
+175,ORD-000135,succeeded,,2,"rate limited once (429), then accepted"
+176,ORD-000136,succeeded,,1,valid order
+177,ORD-000137,succeeded,,1,valid order
+178,ORD-000235,rejected,E_INVALID_SKU_FORMAT,0,SKU not in ABC-1234 format
+179,ORD-000138,succeeded,,1,valid order
+180,ORD-000139,succeeded,,1,valid order
+181,ORD-000140,succeeded,,1,valid order
+182,ORD-000141,succeeded,,1,valid order
+183,ORD-000142,succeeded,,1,valid order
+184,ORD-000143,succeeded,,1,valid order
+185,ORD-000144,succeeded,,1,valid order
+186,ORD-000145,succeeded,,1,valid order
+187,ORD-000204,rejected,E_DUPLICATE_ORDER_CONTENT,0,same order as ORD-000123 under a new order_id
+188,ORD-000146,succeeded,,1,valid order
+189,ORD-000232,rejected,E_INVALID_CURRENCY_FORMAT,0,currency not a 3-letter code
+190,ORD-000206,rejected,E_MISSING_FIELD,0,product_sku left empty
+191,ORD-000147,succeeded,,1,valid order
+192,ORD-000148,succeeded,,1,valid order
+193,ORD-000149,succeeded,,1,valid order
+194,ORD-000150,succeeded,,1,valid order
+195,ORD-000140,rejected,E_DUPLICATE_ORDER_ID,0,exact copy of ORD-000140

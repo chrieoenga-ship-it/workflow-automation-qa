@@ -1,0 +1,7 @@
+order_id,row_number,customer_email,product_sku,quantity,unit_price,currency,total,attempts,error_code,error_message,updated_at
+ORD-000103,129,samir.novak3@example.net,DOC-4001,2,113.10,EUR,226.20,3,E_RETRY_EXHAUSTED,gave up after 3 attempts; last error E_API_TIMEOUT: No response within 1.0s,2026-11-29T00:49:36.792+00:00
+ORD-000113,142,aline.quinn65@example.net,SSD-8001,4,81.65,EUR,326.60,3,E_RETRY_EXHAUSTED,gave up after 3 attempts; last error E_API_HTTP_5XX: HTTP 503: E_SERVICE_UNAVAILABLE,2026-11-29T00:49:37.471+00:00
+ORD-000118,149,brice.costa77@example.com,MON-2001,2,409.88,EUR,819.76,1,E_API_REJECTED,HTTP 422: E_PRODUCT_DISCONTINUED,2026-11-29T00:49:37.502+00:00
+ORD-000120,151,grace.vidal97@example.net,SSD-8001,6,109.70,EUR,658.20,1,E_API_REJECTED,HTTP 422: E_PRODUCT_DISCONTINUED,2026-11-29T00:49:37.514+00:00
+ORD-000124,159,kofi.fontaine85@example.net,DSK-9101,2,539.71,EUR,1079.42,1,E_API_HTTP_4XX,HTTP 400: E_BAD_REQUEST,2026-11-29T00:49:38.747+00:00
+ORD-000125,160,nadia.eriksen94@example.org,HDS-5001,2,97.88,USD,195.76,3,E_RETRY_EXHAUSTED,gave up after 3 attempts; last error E_API_HTTP_5XX: HTTP 503: E_SERVICE_UNAVAILABLE,2026-11-29T00:49:39.366+00:00

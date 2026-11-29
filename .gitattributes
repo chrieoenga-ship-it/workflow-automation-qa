@@ -1,0 +1,6 @@
+# Keep data files byte-identical on every platform
+* text=auto
+*.csv text eol=lf
+*.json text eol=lf
+*.sql text eol=lf
+*.png binary

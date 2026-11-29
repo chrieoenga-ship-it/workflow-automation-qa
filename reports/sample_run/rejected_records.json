@@ -1,0 +1,317 @@
+[
+  {
+    "row_number":27,
+    "order_id":"ORD-000228",
+    "error_codes":"E_INVALID_DATE",
+    "messages":"order_date 2026-02-30 is not a real calendar date",
+    "raw_record":"{\"order_id\": \"ORD-000228\", \"customer_name\": \"Ines Ivanova\", \"customer_email\": \"ines.ivanova43@example.net\", \"product_sku\": \"PRN-9201\", \"quantity\": \"3\", \"unit_price\": \"122.41\", \"currency\": \"EUR\", \"order_date\": \"2026-02-30\", \"country\": \"FR\"}"
+  },
+  {
+    "row_number":30,
+    "order_id":"ORD-000218",
+    "error_codes":"E_INVALID_PRICE",
+    "messages":"unit_price -15.00 is outside 0.01-5000.00",
+    "raw_record":"{\"order_id\": \"ORD-000218\", \"customer_name\": \"Grace Okafor\", \"customer_email\": \"grace.okafor95@example.org\", \"product_sku\": \"LAP-3001\", \"quantity\": \"1\", \"unit_price\": \"-15.00\", \"currency\": \"GBP\", \"order_date\": \"2026-02-14\", \"country\": \"GB\"}"
+  },
+  {
+    "row_number":32,
+    "order_id":"ORD-000209",
+    "error_codes":"E_MISSING_FIELD",
+    "messages":"unit_price is required",
+    "raw_record":"{\"order_id\": \"ORD-000209\", \"customer_name\": \"Rosa Costa\", \"customer_email\": \"rosa.costa68@example.org\", \"product_sku\": \"HDS-5001\", \"quantity\": \"13\", \"unit_price\": \"\", \"currency\": \"EUR\", \"order_date\": \"2026-09-08\", \"country\": \"IE\"}"
+  },
+  {
+    "row_number":37,
+    "order_id":"ORD-000217",
+    "error_codes":"E_INVALID_PRICE",
+    "messages":"unit_price 0.00 is outside 0.01-5000.00",
+    "raw_record":"{\"order_id\": \"ORD-000217\", \"customer_name\": \"Bastien Yilmaz\", \"customer_email\": \"bastien.yilmaz35@example.org\", \"product_sku\": \"MON-2001\", \"quantity\": \"7\", \"unit_price\": \"0.00\", \"currency\": \"EUR\", \"order_date\": \"2026-08-06\", \"country\": \"ES\"}"
+  },
+  {
+    "row_number":47,
+    "order_id":"ORD-000225",
+    "error_codes":"E_INVALID_EMAIL",
+    "messages":"customer_email is not a valid email address",
+    "raw_record":"{\"order_id\": \"ORD-000225\", \"customer_name\": \"Aline Quinn\", \"customer_email\": \"a..b@example.com\", \"product_sku\": \"SSD-8001\", \"quantity\": \"4\", \"unit_price\": \"81.65\", \"currency\": \"EUR\", \"order_date\": \"2026-04-16\", \"country\": \"ES\"}"
+  },
+  {
+    "row_number":48,
+    "order_id":"ORD-000214",
+    "error_codes":"E_INVALID_QUANTITY",
+    "messages":"quantity 250 is outside 1-100",
+    "raw_record":"{\"order_id\": \"ORD-000214\", \"customer_name\": \"Farid Silva\", \"customer_email\": \"farid.silva89@example.org\", \"product_sku\": \"DSK-9101\", \"quantity\": \"250\", \"unit_price\": \"399.26\", \"currency\": \"EUR\", \"order_date\": \"2026-09-25\", \"country\": \"FR\"}"
+  },
+  {
+    "row_number":50,
+    "order_id":"ORD-000210",
+    "error_codes":"E_MISSING_FIELD",
+    "messages":"order_date is required",
+    "raw_record":"{\"order_id\": \"ORD-000210\", \"customer_name\": \"Brice Costa\", \"customer_email\": \"brice.costa77@example.com\", \"product_sku\": \"MON-2001\", \"quantity\": \"2\", \"unit_price\": \"409.88\", \"currency\": \"EUR\", \"order_date\": \"\", \"country\": \"PT\"}"
+  },
+  {
+    "row_number":55,
+    "order_id":"ORD-000007",
+    "error_codes":"E_DUPLICATE_ORDER_ID",
+    "messages":"order_id ORD-000007 already appeared in row 7",
+    "raw_record":"{\"order_id\": \"ORD-000007\", \"customer_name\": \"Aline Fontaine\", \"customer_email\": \"aline.fontaine51@example.net\", \"product_sku\": \"CAM-6001\", \"quantity\": \"9\", \"unit_price\": \"69.16\", \"currency\": \"GBP\", \"order_date\": \"2026-02-24\", \"country\": \"GB\"}"
+  },
+  {
+    "row_number":61,
+    "order_id":"ORD-000234",
+    "error_codes":"E_UNKNOWN_SKU",
+    "messages":"product_sku TAB-9999 is not in the catalogue",
+    "raw_record":"{\"order_id\": \"ORD-000234\", \"customer_name\": \"Kofi Fontaine\", \"customer_email\": \"kofi.fontaine85@example.net\", \"product_sku\": \"TAB-9999\", \"quantity\": \"2\", \"unit_price\": \"539.71\", \"currency\": \"EUR\", \"order_date\": \"2026-03-21\", \"country\": \"IT\"}"
+  },
+  {
+    "row_number":62,
+    "order_id":"ORD-000236",
+    "error_codes":"E_ORDER_TOTAL_LIMIT",
+    "messages":"order total 29980.00 exceeds the limit of 25000.00",
+    "raw_record":"{\"order_id\": \"ORD-000236\", \"customer_name\": \"Bastien Yilmaz\", \"customer_email\": \"bastien.yilmaz35@example.org\", \"product_sku\": \"LAP-3001\", \"quantity\": \"20\", \"unit_price\": \"1499.00\", \"currency\": \"EUR\", \"order_date\": \"2026-08-06\", \"country\": \"ES\"}"
+  },
+  {
+    "row_number":66,
+    "order_id":"ORD-000215",
+    "error_codes":"E_INVALID_TYPE",
+    "messages":"quantity must be a whole number, got '2.5'",
+    "raw_record":"{\"order_id\": \"ORD-000215\", \"customer_name\": \"Wanjiru Haddad\", \"customer_email\": \"wanjiru.haddad16@example.org\", \"product_sku\": \"KBD-1001\", \"quantity\": \"2.5\", \"unit_price\": \"144.46\", \"currency\": \"EUR\", \"order_date\": \"2026-05-04\", \"country\": \"PT\"}"
+  },
+  {
+    "row_number":81,
+    "order_id":"ORD-000239",
+    "error_codes":"E_INVALID_TYPE;E_INVALID_TYPE",
+    "messages":"quantity must be a whole number, got 'abc' | unit_price must be a number, got 'free'",
+    "raw_record":"{\"order_id\": \"ORD-000239\", \"customer_name\": \"Rosa Okafor\", \"customer_email\": \"rosa.okafor25@example.org\", \"product_sku\": \"DOC-4001\", \"quantity\": \"abc\", \"unit_price\": \"free\", \"currency\": \"EUR\", \"order_date\": \"2026-06-24\", \"country\": \"FR\"}"
+  },
+  {
+    "row_number":86,
+    "order_id":"ORD-000213",
+    "error_codes":"E_INVALID_QUANTITY",
+    "messages":"quantity 101 is outside 1-100",
+    "raw_record":"{\"order_id\": \"ORD-000213\", \"customer_name\": \"Victor Okafor\", \"customer_email\": \"victor.okafor46@example.org\", \"product_sku\": \"SSD-8001\", \"quantity\": \"101\", \"unit_price\": \"139.03\", \"currency\": \"EUR\", \"order_date\": \"2026-07-06\", \"country\": \"ES\"}"
+  },
+  {
+    "row_number":89,
+    "order_id":"ORD-000208",
+    "error_codes":"E_MISSING_FIELD",
+    "messages":"customer_name is required",
+    "raw_record":"{\"order_id\": \"ORD-000208\", \"customer_name\": \"\", \"customer_email\": \"uma.abara68@example.net\", \"product_sku\": \"MSE-1002\", \"quantity\": \"3\", \"unit_price\": \"45.88\", \"currency\": \"EUR\", \"order_date\": \"2026-04-13\", \"country\": \"FR\"}"
+  },
+  {
+    "row_number":90,
+    "order_id":"ORD-000202",
+    "error_codes":"E_DUPLICATE_ORDER_CONTENT",
+    "messages":"same customer, product, quantity, price and date as ORD-000072",
+    "raw_record":"{\"order_id\": \"ORD-000202\", \"customer_name\": \"Lea Ivanova\", \"customer_email\": \"lea.ivanova47@example.com\", \"product_sku\": \"KBD-1001\", \"quantity\": \"4\", \"unit_price\": \"125.10\", \"currency\": \"EUR\", \"order_date\": \"2026-08-18\", \"country\": \"IT\"}"
+  },
+  {
+    "row_number":91,
+    "order_id":"ORD-000238",
+    "error_codes":"E_MISSING_FIELD",
+    "messages":"customer_email is required",
+    "raw_record":"{\"order_id\": \"ORD-000238\", \"customer_name\": \"Samir Jansen\", \"customer_email\": \"\", \"product_sku\": \"SSD-8001\", \"quantity\": \"0\", \"unit_price\": \"180.90\", \"currency\": \"GBP\", \"order_date\": \"2026-05-28\", \"country\": \"GB\"}"
+  },
+  {
+    "row_number":93,
+    "order_id":"ORD-000229",
+    "error_codes":"E_INVALID_DATE",
+    "messages":"order_date must be YYYY-MM-DD",
+    "raw_record":"{\"order_id\": \"ORD-000229\", \"customer_name\": \"Elif Laurent\", \"customer_email\": \"elif.laurent78@example.org\", \"product_sku\": \"CAM-6001\", \"quantity\": \"6\", \"unit_price\": \"94.73\", \"currency\": \"EUR\", \"order_date\": \"15\/03\/2026\", \"country\": \"IT\"}"
+  },
+  {
+    "row_number":94,
+    "order_id":"ORD-000230",
+    "error_codes":"E_DATE_TOO_OLD",
+    "messages":"order_date 2023-12-31 is before 2024-01-01",
+    "raw_record":"{\"order_id\": \"ORD-000230\", \"customer_name\": \"Uma Eriksen\", \"customer_email\": \"uma.eriksen37@example.org\", \"product_sku\": \"SSD-8001\", \"quantity\": \"8\", \"unit_price\": \"165.50\", \"currency\": \"EUR\", \"order_date\": \"2023-12-31\", \"country\": \"FR\"}"
+  },
+  {
+    "row_number":96,
+    "order_id":"ORD-000240",
+    "error_codes":"E_MALFORMED_ROW",
+    "messages":"Row has 1 more value(s) than the header",
+    "raw_record":"{\"order_id\": \"ORD-000240\", \"customer_name\": \"Bastien Dubois\", \"customer_email\": \"bastien.dubois92@example.org\", \"product_sku\": \"DOC-4001\", \"quantity\": \"2\", \"unit_price\": \"198.92\", \"currency\": \"EUR\", \"order_date\": \"2026-01-19\", \"country\": \"NL\"}"
+  },
+  {
+    "row_number":100,
+    "order_id":"ORD-000233",
+    "error_codes":"E_UNSUPPORTED_COUNTRY",
+    "messages":"country JP is not served",
+    "raw_record":"{\"order_id\": \"ORD-000233\", \"customer_name\": \"Victor Yilmaz\", \"customer_email\": \"victor.yilmaz99@example.net\", \"product_sku\": \"SSD-8001\", \"quantity\": \"6\", \"unit_price\": \"124.58\", \"currency\": \"EUR\", \"order_date\": \"2026-06-18\", \"country\": \"JP\"}"
+  },
+  {
+    "row_number":101,
+    "order_id":"ORD-000216",
+    "error_codes":"E_INVALID_TYPE",
+    "messages":"quantity must be a whole number, got 'three'",
+    "raw_record":"{\"order_id\": \"ORD-000216\", \"customer_name\": \"Priya Wekesa\", \"customer_email\": \"priya.wekesa91@example.net\", \"product_sku\": \"MON-2001\", \"quantity\": \"three\", \"unit_price\": \"527.00\", \"currency\": \"GBP\", \"order_date\": \"2026-11-19\", \"country\": \"GB\"}"
+  },
+  {
+    "row_number":105,
+    "order_id":"ORD-000222",
+    "error_codes":"E_INVALID_EMAIL",
+    "messages":"customer_email is not a valid email address",
+    "raw_record":"{\"order_id\": \"ORD-000222\", \"customer_name\": \"Aline Quinn\", \"customer_email\": \"anna.kamau@\", \"product_sku\": \"SSD-8001\", \"quantity\": \"4\", \"unit_price\": \"81.65\", \"currency\": \"EUR\", \"order_date\": \"2026-04-16\", \"country\": \"ES\"}"
+  },
+  {
+    "row_number":110,
+    "order_id":"ORD-000058",
+    "error_codes":"E_DUPLICATE_ORDER_ID",
+    "messages":"order_id ORD-000058 already appeared in row 69",
+    "raw_record":"{\"order_id\": \"ORD-000058\", \"customer_name\": \"Wanjiru Moreau\", \"customer_email\": \"wanjiru.moreau85@example.com\", \"product_sku\": \"PRN-9201\", \"quantity\": \"5\", \"unit_price\": \"214.62\", \"currency\": \"GBP\", \"order_date\": \"2026-03-02\", \"country\": \"GB\"}"
+  },
+  {
+    "row_number":121,
+    "order_id":"ORD-000226",
+    "error_codes":"E_INVALID_EMAIL",
+    "messages":"customer_email is not a valid email address",
+    "raw_record":"{\"order_id\": \"ORD-000226\", \"customer_name\": \"Bastien Jansen\", \"customer_email\": \"space in@example.com\", \"product_sku\": \"SSD-8001\", \"quantity\": \"8\", \"unit_price\": \"148.45\", \"currency\": \"EUR\", \"order_date\": \"2026-04-16\", \"country\": \"FR\"}"
+  },
+  {
+    "row_number":123,
+    "order_id":"ORD-000221",
+    "error_codes":"E_INVALID_TYPE",
+    "messages":"unit_price must be a number, got '12,50'",
+    "raw_record":"{\"order_id\": \"ORD-000221\", \"customer_name\": \"Wanjiru Zimmer\", \"customer_email\": \"wanjiru.zimmer88@example.net\", \"product_sku\": \"DOC-4001\", \"quantity\": \"8\", \"unit_price\": \"12,50\", \"currency\": \"EUR\", \"order_date\": \"2026-10-21\", \"country\": \"DE\"}"
+  },
+  {
+    "row_number":127,
+    "order_id":"ORD-000223",
+    "error_codes":"E_INVALID_EMAIL",
+    "messages":"customer_email is not a valid email address",
+    "raw_record":"{\"order_id\": \"ORD-000223\", \"customer_name\": \"Hugo Jansen\", \"customer_email\": \"no-at-sign.example.com\", \"product_sku\": \"DSK-9101\", \"quantity\": \"3\", \"unit_price\": \"806.24\", \"currency\": \"EUR\", \"order_date\": \"2026-11-01\", \"country\": \"PT\"}"
+  },
+  {
+    "row_number":132,
+    "order_id":"ORD-000212",
+    "error_codes":"E_INVALID_QUANTITY",
+    "messages":"quantity -3 is outside 1-100",
+    "raw_record":"{\"order_id\": \"ORD-000212\", \"customer_name\": \"Chloe Novak\", \"customer_email\": \"chloe.novak19@example.org\", \"product_sku\": \"MON-2001\", \"quantity\": \"-3\", \"unit_price\": \"505.47\", \"currency\": \"EUR\", \"order_date\": \"2026-09-02\", \"country\": \"FR\"}"
+  },
+  {
+    "row_number":133,
+    "order_id":"ORD-000205",
+    "error_codes":"E_MISSING_FIELD",
+    "messages":"customer_email is required",
+    "raw_record":"{\"order_id\": \"ORD-000205\", \"customer_name\": \"Aline Wekesa\", \"customer_email\": \"\", \"product_sku\": \"KBD-1001\", \"quantity\": \"23\", \"unit_price\": \"51.73\", \"currency\": \"EUR\", \"order_date\": \"2026-07-26\", \"country\": \"NL\"}"
+  },
+  {
+    "row_number":140,
+    "order_id":"ORD-000211",
+    "error_codes":"E_INVALID_QUANTITY",
+    "messages":"quantity 0 is outside 1-100",
+    "raw_record":"{\"order_id\": \"ORD-000211\", \"customer_name\": \"Uma Abara\", \"customer_email\": \"uma.abara82@example.com\", \"product_sku\": \"MON-2001\", \"quantity\": \"0\", \"unit_price\": \"344.46\", \"currency\": \"GBP\", \"order_date\": \"2026-04-27\", \"country\": \"GB\"}"
+  },
+  {
+    "row_number":143,
+    "order_id":"ORD-000227",
+    "error_codes":"E_FUTURE_DATE",
+    "messages":"order_date 2031-01-15 is in the future",
+    "raw_record":"{\"order_id\": \"ORD-000227\", \"customer_name\": \"Grace Abara\", \"customer_email\": \"grace.abara64@example.com\", \"product_sku\": \"SSD-8001\", \"quantity\": \"7\", \"unit_price\": \"123.22\", \"currency\": \"GBP\", \"order_date\": \"2031-01-15\", \"country\": \"GB\"}"
+  },
+  {
+    "row_number":145,
+    "order_id":"ORD-000219",
+    "error_codes":"E_INVALID_PRICE",
+    "messages":"unit_price 5000.01 is outside 0.01-5000.00",
+    "raw_record":"{\"order_id\": \"ORD-000219\", \"customer_name\": \"Yann Umar\", \"customer_email\": \"yann.umar18@example.org\", \"product_sku\": \"KBD-1001\", \"quantity\": \"5\", \"unit_price\": \"5000.01\", \"currency\": \"GBP\", \"order_date\": \"2026-02-10\", \"country\": \"GB\"}"
+  },
+  {
+    "row_number":152,
+    "order_id":"ORD-000033",
+    "error_codes":"E_DUPLICATE_ORDER_ID",
+    "messages":"order_id ORD-000033 already appeared in row 36",
+    "raw_record":"{\"order_id\": \"ORD-000033\", \"customer_name\": \"Oscar Wekesa\", \"customer_email\": \"oscar.wekesa77@example.org\", \"product_sku\": \"KBD-1001\", \"quantity\": \"4\", \"unit_price\": \"148.71\", \"currency\": \"EUR\", \"order_date\": \"2026-02-20\", \"country\": \"NL\"}"
+  },
+  {
+    "row_number":154,
+    "order_id":"ORD-000224",
+    "error_codes":"E_INVALID_EMAIL",
+    "messages":"customer_email is not a valid email address",
+    "raw_record":"{\"order_id\": \"ORD-000224\", \"customer_name\": \"Samir Jansen\", \"customer_email\": \"x@example\", \"product_sku\": \"MON-2001\", \"quantity\": \"4\", \"unit_price\": \"302.53\", \"currency\": \"EUR\", \"order_date\": \"2026-06-27\", \"country\": \"NL\"}"
+  },
+  {
+    "row_number":157,
+    "order_id":"ORD-000201",
+    "error_codes":"E_DUPLICATE_ORDER_CONTENT",
+    "messages":"same customer, product, quantity, price and date as ORD-000015",
+    "raw_record":"{\"order_id\": \"ORD-000201\", \"customer_name\": \"Yann Moreau\", \"customer_email\": \"yann.moreau94@example.net\", \"product_sku\": \"MON-2001\", \"quantity\": \"1\", \"unit_price\": \"380.60\", \"currency\": \"EUR\", \"order_date\": \"2026-02-05\", \"country\": \"IT\"}"
+  },
+  {
+    "row_number":158,
+    "order_id":"ORD-000220",
+    "error_codes":"E_INVALID_PRICE",
+    "messages":"unit_price 19.999 has more than 2 decimal places",
+    "raw_record":"{\"order_id\": \"ORD-000220\", \"customer_name\": \"Uma Umar\", \"customer_email\": \"uma.umar77@example.net\", \"product_sku\": \"LAP-3001\", \"quantity\": \"1\", \"unit_price\": \"19.999\", \"currency\": \"EUR\", \"order_date\": \"2026-09-12\", \"country\": \"FR\"}"
+  },
+  {
+    "row_number":168,
+    "order_id":"ORD-12",
+    "error_codes":"E_INVALID_ORDER_ID",
+    "messages":"order_id must look like ORD-000123",
+    "raw_record":"{\"order_id\": \"ORD-12\", \"customer_name\": \"Grace Okafor\", \"customer_email\": \"grace.okafor95@example.org\", \"product_sku\": \"LAP-3001\", \"quantity\": \"1\", \"unit_price\": \"936.43\", \"currency\": \"GBP\", \"order_date\": \"2026-02-14\", \"country\": \"GB\"}"
+  },
+  {
+    "row_number":169,
+    "order_id":"ORD-000231",
+    "error_codes":"E_UNSUPPORTED_CURRENCY",
+    "messages":"currency JPY is not accepted",
+    "raw_record":"{\"order_id\": \"ORD-000231\", \"customer_name\": \"Celine Silva\", \"customer_email\": \"celine.silva77@example.org\", \"product_sku\": \"PRN-9201\", \"quantity\": \"4\", \"unit_price\": \"201.80\", \"currency\": \"JPY\", \"order_date\": \"2026-05-19\", \"country\": \"PT\"}"
+  },
+  {
+    "row_number":170,
+    "order_id":"ORD-000207",
+    "error_codes":"E_MISSING_FIELD",
+    "messages":"quantity is required",
+    "raw_record":"{\"order_id\": \"ORD-000207\", \"customer_name\": \"Chloe Bernard\", \"customer_email\": \"chloe.bernard96@example.com\", \"product_sku\": \"CHR-9001\", \"quantity\": \"\", \"unit_price\": \"229.43\", \"currency\": \"EUR\", \"order_date\": \"2026-09-08\", \"country\": \"BE\"}"
+  },
+  {
+    "row_number":171,
+    "order_id":"ORD-000203",
+    "error_codes":"E_DUPLICATE_ORDER_CONTENT",
+    "messages":"same customer, product, quantity, price and date as ORD-000096",
+    "raw_record":"{\"order_id\": \"ORD-000203\", \"customer_name\": \"Rosa Costa\", \"customer_email\": \"rosa.costa68@example.org\", \"product_sku\": \"HDS-5001\", \"quantity\": \"13\", \"unit_price\": \"69.81\", \"currency\": \"EUR\", \"order_date\": \"2026-09-08\", \"country\": \"IE\"}"
+  },
+  {
+    "row_number":172,
+    "order_id":"ORD-000101",
+    "error_codes":"E_DUPLICATE_ORDER_ID",
+    "messages":"order_id ORD-000101 already appeared in row 126",
+    "raw_record":"{\"order_id\": \"ORD-000101\", \"customer_name\": \"Brice Jansen\", \"customer_email\": \"brice.jansen24@example.net\", \"product_sku\": \"PRN-9201\", \"quantity\": \"5\", \"unit_price\": \"259.20\", \"currency\": \"USD\", \"order_date\": \"2026-09-03\", \"country\": \"US\"}"
+  },
+  {
+    "row_number":178,
+    "order_id":"ORD-000235",
+    "error_codes":"E_INVALID_SKU_FORMAT",
+    "messages":"product_sku must look like ABC-1234",
+    "raw_record":"{\"order_id\": \"ORD-000235\", \"customer_name\": \"Dario Umar\", \"customer_email\": \"dario.umar25@example.org\", \"product_sku\": \"keyboard\", \"quantity\": \"8\", \"unit_price\": \"69.27\", \"currency\": \"EUR\", \"order_date\": \"2026-06-01\", \"country\": \"FR\"}"
+  },
+  {
+    "row_number":187,
+    "order_id":"ORD-000204",
+    "error_codes":"E_DUPLICATE_ORDER_CONTENT",
+    "messages":"same customer, product, quantity, price and date as ORD-000123",
+    "raw_record":"{\"order_id\": \"ORD-000204\", \"customer_name\": \"Celine Silva\", \"customer_email\": \"celine.silva77@example.org\", \"product_sku\": \"PRN-9201\", \"quantity\": \"4\", \"unit_price\": \"201.80\", \"currency\": \"EUR\", \"order_date\": \"2026-05-19\", \"country\": \"PT\"}"
+  },
+  {
+    "row_number":189,
+    "order_id":"ORD-000232",
+    "error_codes":"E_INVALID_CURRENCY_FORMAT",
+    "messages":"currency must be a 3-letter ISO 4217 code",
+    "raw_record":"{\"order_id\": \"ORD-000232\", \"customer_name\": \"Bastien Dubois\", \"customer_email\": \"bastien.dubois27@example.com\", \"product_sku\": \"CBL-7001\", \"quantity\": \"11\", \"unit_price\": \"14.54\", \"currency\": \"EURO\", \"order_date\": \"2026-02-28\", \"country\": \"FR\"}"
+  },
+  {
+    "row_number":190,
+    "order_id":"ORD-000206",
+    "error_codes":"E_MISSING_FIELD",
+    "messages":"product_sku is required",
+    "raw_record":"{\"order_id\": \"ORD-000206\", \"customer_name\": \"Chloe Novak\", \"customer_email\": \"chloe.novak19@example.org\", \"product_sku\": \"\", \"quantity\": \"2\", \"unit_price\": \"505.47\", \"currency\": \"EUR\", \"order_date\": \"2026-09-02\", \"country\": \"FR\"}"
+  },
+  {
+    "row_number":195,
+    "order_id":"ORD-000140",
+    "error_codes":"E_DUPLICATE_ORDER_ID",
+    "messages":"order_id ORD-000140 already appeared in row 181",
+    "raw_record":"{\"order_id\": \"ORD-000140\", \"customer_name\": \"Farid Garcia\", \"customer_email\": \"farid.garcia34@example.com\", \"product_sku\": \"PRN-9201\", \"quantity\": \"7\", \"unit_price\": \"205.79\", \"currency\": \"EUR\", \"order_date\": \"2026-06-12\", \"country\": \"NL\"}"
+  }
+]

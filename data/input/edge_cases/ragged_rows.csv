@@ -1,0 +1,4 @@
+order_id,customer_name,customer_email,product_sku,quantity,unit_price,currency,order_date,country
+ORD-000001,Amara Novak,amara.novak93@example.com,DSK-9101,4,441.09,EUR,2026-07-10,FR
+ORD-000002,Amara Novak,amara.novak93@example.com,DSK-9101,4,441.09,EUR,2026-07-10,FR,EXTRA
+ORD-000003,Short Row

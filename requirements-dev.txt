@@ -1,0 +1,5 @@
+# Development and CI tools
+-r requirements.txt
+pytest>=8.0
+pytest-html>=4.1
+ruff>=0.6

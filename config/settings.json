@@ -1,0 +1,29 @@
+{
+  "database_path": "workflow.db",
+  "reports_dir": "reports",
+  "log_dir": "logs",
+  "api": {
+    "base_url": "embedded",
+    "timeout_seconds": 1.0,
+    "scenarios_file": "data/input/api_scenarios.json",
+    "mock_slow_response_seconds": 1.5
+  },
+  "retry": {
+    "max_attempts": 3,
+    "backoff_base_seconds": 0.2,
+    "backoff_factor": 2.0,
+    "backoff_max_seconds": 2.0,
+    "retry_on_status": [429, 500, 502, 503, 504]
+  },
+  "business_rules": {
+    "quantity_min": 1,
+    "quantity_max": 100,
+    "unit_price_min": "0.01",
+    "unit_price_max": "5000.00",
+    "order_total_max": "25000.00",
+    "currencies": ["EUR", "USD", "GBP"],
+    "countries": ["BE", "DE", "ES", "FR", "GB", "IE", "IT", "KE", "NL", "PT", "US"],
+    "earliest_order_date": "2024-01-01",
+    "catalog_file": "config/catalog.json"
+  }
+}

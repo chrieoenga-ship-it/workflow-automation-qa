@@ -1,0 +1,16 @@
+{
+  "products": [
+    {"sku": "KBD-1001", "name": "Mechanical keyboard", "price_min": "49.00", "price_max": "149.00"},
+    {"sku": "MSE-1002", "name": "Wireless mouse", "price_min": "15.00", "price_max": "79.00"},
+    {"sku": "MON-2001", "name": "27-inch monitor", "price_min": "179.00", "price_max": "649.00"},
+    {"sku": "LAP-3001", "name": "14-inch laptop", "price_min": "699.00", "price_max": "1899.00"},
+    {"sku": "DOC-4001", "name": "USB-C docking station", "price_min": "89.00", "price_max": "289.00"},
+    {"sku": "HDS-5001", "name": "Headset with microphone", "price_min": "29.00", "price_max": "199.00"},
+    {"sku": "CAM-6001", "name": "1080p webcam", "price_min": "39.00", "price_max": "129.00"},
+    {"sku": "CBL-7001", "name": "USB-C cable, 2 m", "price_min": "6.00", "price_max": "24.00"},
+    {"sku": "SSD-8001", "name": "1 TB external SSD", "price_min": "69.00", "price_max": "189.00"},
+    {"sku": "CHR-9001", "name": "Ergonomic office chair", "price_min": "159.00", "price_max": "549.00"},
+    {"sku": "DSK-9101", "name": "Height-adjustable desk", "price_min": "249.00", "price_max": "899.00"},
+    {"sku": "PRN-9201", "name": "Laser printer", "price_min": "119.00", "price_max": "399.00"}
+  ]
+}

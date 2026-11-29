@@ -1,0 +1,6 @@
+# Runtime dependencies (Python 3.10+)
+requests>=2.31,<3
+pydantic>=2.6,<3
+pandas>=2.1
+streamlit>=1.40
+plotly>=5.22

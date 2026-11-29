@@ -1,0 +1,10 @@
+{
+  "records": 195,
+  "succeeded": 144,
+  "failed": 6,
+  "rejected": 45,
+  "skipped_already_processed": 0,
+  "retries": 18,
+  "api_scenarios": 15,
+  "injected_rejections": 45
+}

@@ -1,0 +1,138 @@
+{
+  "orders": [
+    {
+      "order_id": "ORD-000301",
+      "customer_name": "Amara Laurent",
+      "customer_email": "amara.laurent24@example.com",
+      "product_sku": "CBL-7001",
+      "quantity": 21,
+      "unit_price": 15.33,
+      "currency": "EUR",
+      "order_date": "2026-06-25",
+      "country": "PT"
+    },
+    {
+      "order_id": "ORD-000302",
+      "customer_name": "Farid Silva",
+      "customer_email": "farid.silva89@example.org",
+      "product_sku": "DSK-9101",
+      "quantity": 10,
+      "unit_price": 399.26,
+      "currency": "EUR",
+      "order_date": "2026-09-25",
+      "country": "FR"
+    },
+    {
+      "order_id": "ORD-000303",
+      "customer_name": "Uma Abara",
+      "customer_email": "uma.abara49@example.com",
+      "product_sku": "MON-2001",
+      "quantity": 2,
+      "unit_price": 571.87,
+      "currency": "EUR",
+      "order_date": "2026-08-02",
+      "country": "IE"
+    },
+    {
+      "order_id": "ORD-000304",
+      "customer_name": "Uma Quinn",
+      "customer_email": "uma.quinn42@example.org",
+      "product_sku": "CAM-6001",
+      "quantity": 11,
+      "unit_price": 92.56,
+      "currency": "EUR",
+      "order_date": "2026-03-26",
+      "country": "IT"
+    },
+    {
+      "order_id": "ORD-000305",
+      "customer_name": "Celine Wekesa",
+      "customer_email": "celine.wekesa72@example.net",
+      "product_sku": "KBD-1001",
+      "quantity": 4,
+      "unit_price": 57.6,
+      "currency": "EUR",
+      "order_date": "2026-02-09",
+      "country": "FR"
+    },
+    {
+      "order_id": "ORD-000306",
+      "customer_name": "Brice Rossi",
+      "customer_email": "brice.rossi8@example.org",
+      "product_sku": "HDS-5001",
+      "quantity": 5,
+      "unit_price": 197.31,
+      "currency": "USD",
+      "order_date": "2026-09-21",
+      "country": "KE"
+    },
+    {
+      "order_id": "ORD-000307",
+      "customer_name": "Chloe Bernard",
+      "customer_email": "chloe.bernard96@example.com",
+      "product_sku": "CHR-9001",
+      "quantity": 5,
+      "unit_price": 229.43,
+      "currency": "EUR",
+      "order_date": "2026-09-08",
+      "country": "BE"
+    },
+    {
+      "order_id": "ORD-000308",
+      "customer_name": "Uma Abara",
+      "customer_email": "uma.abara82@example.com",
+      "product_sku": "MON-2001",
+      "quantity": 9,
+      "unit_price": 344.46,
+      "currency": "GBP",
+      "order_date": "2026-04-27",
+      "country": "GB"
+    },
+    {
+      "order_id": "ORD-000309",
+      "customer_name": "Zoe Costa",
+      "customer_email": "zoe.costa69@example.net",
+      "product_sku": "DSK-9101",
+      "quantity": 3,
+      "unit_price": 545.9,
+      "currency": "USD",
+      "order_date": "2026-01-15",
+      "country": "KE"
+    },
+    {
+      "order_id": "ORD-000310",
+      "customer_name": "Celine Petit",
+      "customer_email": "celine.petit20@example.org",
+      "product_sku": "PRN-9201",
+      "quantity": 3,
+      "unit_price": 370.96,
+      "currency": "EUR",
+      "order_date": "2026-08-25",
+      "country": "DE"
+    },
+    {
+      "order_id": "ORD-000311",
+      "customer_name": "Amara Laurent",
+      "customer_email": "amara.laurent24@example.com",
+      "product_sku": "CBL-7001",
+      "quantity": [
+        2
+      ],
+      "unit_price": true,
+      "currency": "EUR",
+      "order_date": "2026-06-25",
+      "country": "PT"
+    },
+    {
+      "order_id": "ORD-000312",
+      "customer_name": "Farid Silva",
+      "customer_email": 12345,
+      "product_sku": "DSK-9101",
+      "quantity": true,
+      "unit_price": 399.26,
+      "currency": "EUR",
+      "order_date": "2026-09-25",
+      "country": "FR"
+    }
+  ]
+}
